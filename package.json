@@ -1,0 +1,13 @@
+{
+  "name": "domarn-halla",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check api/analyze.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
